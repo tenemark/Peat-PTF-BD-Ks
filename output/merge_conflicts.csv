@@ -1,0 +1,915 @@
+﻿group_id,column,chosen,others
+G00001,Lat,morris_2022=52.502,qi_2025=52.503079
+G00001,Lon,morris_2022=-4.019,qi_2025=-4.0116473
+G00001,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00001,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00002,Lat,morris_2022=52.502,qi_2025=52.500682
+G00002,Lon,morris_2022=-4.019,qi_2025=-4.0114347
+G00002,Ks (m/s),morris_2022=2.82e-07,qi_2025=2.824889378365107e-07
+G00002,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00002,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00003,Lat,morris_2022=52.502,qi_2025=52.500682
+G00003,Lon,morris_2022=-4.019,qi_2025=-4.0114347
+G00003,Ks (m/s),morris_2022=4.02e-07,qi_2025=4.024922359499621e-07
+G00003,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00003,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00004,Lat,morris_2022=52.502,qi_2025=52.503713
+G00004,Lon,morris_2022=-4.019,qi_2025=-4.0108364
+G00004,Ks (m/s),morris_2022=6.81e-05,qi_2025=6.810790996646424e-05
+G00004,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00004,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00005,Lat,morris_2022=52.502,qi_2025=52.503713
+G00005,Lon,morris_2022=-4.019,qi_2025=-4.0108364
+G00005,Ks (m/s),morris_2022=3.2e-07,qi_2025=3.196873472629156e-07
+G00005,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00005,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00006,Lat,morris_2022=52.502,qi_2025=52.502892
+G00006,Lon,morris_2022=-4.019,qi_2025=-4.0131416
+G00006,Depth (m),morris_2022=0.043,qi_2025=0.0425
+G00006,Ks (m/s),morris_2022=5.83e-05,qi_2025=5.8270034322969125e-05
+G00006,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00006,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00007,Lat,morris_2022=52.502,qi_2025=52.502892
+G00007,Lon,morris_2022=-4.019,qi_2025=-4.0131416
+G00007,Ks (m/s),morris_2022=8.63e-05,qi_2025=8.629886615709386e-05
+G00007,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00007,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00008,Lat,morris_2022=52.502,qi_2025=52.504761
+G00008,Lon,morris_2022=-4.019,qi_2025=-4.0094697
+G00008,Ks (m/s),morris_2022=2.51e-05,qi_2025=2.50002959982477e-05
+G00008,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00008,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00009,Lat,morris_2022=52.502,qi_2025=52.499549
+G00009,Lon,morris_2022=-4.019,qi_2025=-4.0146242
+G00009,Ks (m/s),morris_2022=5.73e-07,qi_2025=5.73149195236284e-07
+G00009,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00009,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00010,Lat,morris_2022=52.502,qi_2025=52.499549
+G00010,Lon,morris_2022=-4.019,qi_2025=-4.0146242
+G00010,Ks (m/s),morris_2022=6.75e-07,qi_2025=6.752777206453653e-07
+G00010,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00010,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00011,Lat,morris_2022=52.502,qi_2025=52.500835
+G00011,Lon,morris_2022=-4.019,qi_2025=-4.0146094
+G00011,Ks (m/s),morris_2022=3.15e-06,qi_2025=3.1454729374133866e-06
+G00011,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00011,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00012,Lat,morris_2022=52.502,qi_2025=52.501492
+G00012,Lon,morris_2022=-4.019,qi_2025=-4.0124588
+G00012,Ks (m/s),morris_2022=1.21e-06,qi_2025=1.2064410470470573e-06
+G00012,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00012,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00013,Lat,morris_2022=52.502,qi_2025=52.500105
+G00013,Lon,morris_2022=-4.019,qi_2025=-4.0168007
+G00013,Ks (m/s),morris_2022=4.37e-05,qi_2025=4.374208499831713e-05
+G00013,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00013,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00014,Lat,morris_2022=52.502,qi_2025=52.500105
+G00014,Lon,morris_2022=-4.019,qi_2025=-4.0168007
+G00014,Ks (m/s),morris_2022=5.73e-06,qi_2025=5.734867042922617e-06
+G00014,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00014,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00015,Lat,morris_2022=52.502,qi_2025=52.500105
+G00015,Lon,morris_2022=-4.019,qi_2025=-4.0168007
+G00015,Ks (m/s),morris_2022=1.23e-05,qi_2025=1.2329931062256591e-05
+G00015,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00015,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00016,Lat,morris_2022=52.502,qi_2025=52.501306
+G00016,Lon,morris_2022=-4.019,qi_2025=-4.0196403
+G00016,Ks (m/s),morris_2022=0.000102915,qi_2025=0.0001029151475731
+G00016,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00016,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00017,Lat,morris_2022=52.502,qi_2025=52.501306
+G00017,Lon,morris_2022=-4.019,qi_2025=-4.0196403
+G00017,Ks (m/s),morris_2022=0.000143346,qi_2025=0.0001433456926454
+G00017,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00017,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00018,Lon,morris_2022=-4.019,qi_2025=-4.0162074
+G00018,Ks (m/s),morris_2022=8.01e-06,qi_2025=8.005872844356199e-06
+G00018,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00018,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00019,Lat,morris_2022=52.502,qi_2025=52.504496
+G00019,Lon,morris_2022=-4.019,qi_2025=-4.0113289
+G00019,Ks (m/s),morris_2022=8.13e-05,qi_2025=8.131644667593389e-05
+G00019,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00019,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00020,Lat,morris_2022=52.502,qi_2025=52.501819
+G00020,Lon,morris_2022=-4.019,qi_2025=-4.0106763
+G00020,Ks (m/s),morris_2022=1.0255e-05,qi_2025=1.0267424214475603e-05
+G00020,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00020,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00021,Lat,morris_2022=52.502,qi_2025=52.502072
+G00021,Lon,morris_2022=-4.019,qi_2025=-4.0142976
+G00021,Ks (m/s),morris_2022=7.6e-06,qi_2025=7.599677624741723e-06
+G00021,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00021,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00022,Lat,morris_2022=52.502,qi_2025=52.502072
+G00022,Lon,morris_2022=-4.019,qi_2025=-4.0142976
+G00022,Ks (m/s),morris_2022=7.75e-08,qi_2025=7.745966692414835e-08
+G00022,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00022,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00023,Lat,morris_2022=52.502,qi_2025=52.504073
+G00023,Lon,morris_2022=-4.019,qi_2025=-4.0124
+G00023,Ks (m/s),morris_2022=4.89e-05,qi_2025=4.894069472330772e-05
+G00023,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00023,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00024,Lat,morris_2022=52.502,qi_2025=52.504073
+G00024,Lon,morris_2022=-4.019,qi_2025=-4.0124
+G00024,Ks (m/s),morris_2022=2.18e-05,qi_2025=2.1834749826824212e-05
+G00024,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00024,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00025,Lat,morris_2022=52.502,qi_2025=52.504073
+G00025,Lon,morris_2022=-4.019,qi_2025=-4.0124
+G00025,Ks (m/s),morris_2022=3.23e-05,qi_2025=3.229563747629082e-05
+G00025,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00025,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00026,Lat,morris_2022=52.502,qi_2025=52.503626
+G00026,Lon,morris_2022=-4.019,qi_2025=-4.015459
+G00026,Ks (m/s),morris_2022=1.88e-05,qi_2025=1.8785260179193688e-05
+G00026,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00026,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00027,Lat,morris_2022=52.502,qi_2025=52.503626
+G00027,Lon,morris_2022=-4.019,qi_2025=-4.015459
+G00027,Ks (m/s),morris_2022=7e-07,qi_2025=7.001428425685719e-07
+G00027,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00027,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00028,Lat,morris_2022=52.502,qi_2025=52.503779
+G00028,Lon,morris_2022=-4.019,qi_2025=-4.0143757
+G00028,Ks (m/s),morris_2022=3.89e-05,qi_2025=3.888407386064377e-05
+G00028,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00028,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00029,Lat,morris_2022=52.502,qi_2025=52.503779
+G00029,Lon,morris_2022=-4.019,qi_2025=-4.0143757
+G00029,Ks (m/s),morris_2022=1.3e-06,qi_2025=1.2991535705989496e-06
+G00029,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00029,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00030,Lat,morris_2022=52.502,qi_2025=52.501819
+G00030,Lon,morris_2022=-4.019,qi_2025=-4.0106763
+G00030,Ks (m/s),morris_2022=1.12e-05,qi_2025=1.1176761606118294e-05
+G00030,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00030,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00031,Lat,morris_2022=52.502,qi_2025=52.502523
+G00031,Lon,morris_2022=-4.019,qi_2025=-4.0078353
+G00031,Ks (m/s),morris_2022=3.5e-07,qi_2025=3.49857113690718e-07
+G00031,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00031,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00032,Lat,morris_2022=52.502,qi_2025=52.502622
+G00032,Lon,morris_2022=-4.019,qi_2025=-4.0094311
+G00032,Ks (m/s),morris_2022=4.53e-05,qi_2025=4.529910595144236e-05
+G00032,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00032,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00033,Lat,morris_2022=52.502,qi_2025=52.502622
+G00033,Lon,morris_2022=-4.019,qi_2025=-4.0094311
+G00033,Ks (m/s),morris_2022=4.34e-07,qi_2025=4.342810150121693e-07
+G00033,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00033,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00034,Lat,morris_2022=52.502,qi_2025=52.505047
+G00034,Lon,morris_2022=-4.019,qi_2025=-4.0085397
+G00034,Ks (m/s),morris_2022=1.9e-05,qi_2025=1.89548938271888e-05
+G00034,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00034,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00035,Lat,morris_2022=52.502,qi_2025=52.505047
+G00035,Lon,morris_2022=-4.019,qi_2025=-4.0085397
+G00035,Ks (m/s),morris_2022=1.83e-06,qi_2025=1.8286607121059936e-06
+G00035,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00035,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00036,Lat,morris_2022=52.502,qi_2025=52.504761
+G00036,Lon,morris_2022=-4.019,qi_2025=-4.0094697
+G00036,Ks (m/s),morris_2022=1.84e-05,qi_2025=1.8395700584647488e-05
+G00036,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00036,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00037,Lat,morris_2022=52.502,qi_2025=52.507412
+G00037,Lon,morris_2022=-4.019,qi_2025=-4.0121989
+G00037,Ks (m/s),morris_2022=2.99e-05,qi_2025=2.9896260635738377e-05
+G00037,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00037,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00038,Lat,morris_2022=52.502,qi_2025=52.507412
+G00038,Lon,morris_2022=-4.019,qi_2025=-4.0121989
+G00038,Ks (m/s),morris_2022=3.61e-06,qi_2025=3.608323710533743e-06
+G00038,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00038,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00039,Lat,morris_2022=52.502,qi_2025=52.507412
+G00039,Lon,morris_2022=-4.019,qi_2025=-4.0121989
+G00039,Ks (m/s),morris_2022=6.93e-08,qi_2025=6.92820323027551e-08
+G00039,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00039,Microform,morris_2022=3_lawn,qi_2025=lawn
+G00040,Lat,morris_2022=52.502,qi_2025=52.508284
+G00040,Lon,morris_2022=-4.019,qi_2025=-4.0138449
+G00040,Ks (m/s),morris_2022=4.17e-07,qi_2025=4.171330722922842e-07
+G00040,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00040,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00041,Lat,morris_2022=52.502,qi_2025=52.508284
+G00041,Lon,morris_2022=-4.019,qi_2025=-4.0138449
+G00041,Ks (m/s),morris_2022=2.67e-07,qi_2025=2.6720778431774776e-07
+G00041,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00041,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00042,Lat,morris_2022=52.502,qi_2025=52.506422
+G00042,Lon,morris_2022=-4.019,qi_2025=-4.0133619
+G00042,Ks (m/s),morris_2022=1.65e-06,qi_2025=1.647725705328408e-06
+G00042,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00042,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00043,Lat,morris_2022=52.502,qi_2025=52.506422
+G00043,Lon,morris_2022=-4.019,qi_2025=-4.0133619
+G00043,Ks (m/s),morris_2022=1.28e-06,qi_2025=1.2799609369039351e-06
+G00043,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00043,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00044,Lat,morris_2022=52.502,qi_2025=52.507519
+G00044,Lon,morris_2022=-4.019,qi_2025=-4.0154456
+G00044,Ks (m/s),morris_2022=4.63e-06,qi_2025=4.628952365276618e-06
+G00044,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00044,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00045,Lat,morris_2022=52.502,qi_2025=52.507519
+G00045,Lon,morris_2022=-4.019,qi_2025=-4.0154456
+G00045,Ks (m/s),morris_2022=1.99e-07,qi_2025=1.98997487421324e-07
+G00045,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00045,Microform,morris_2022=5_hummock,qi_2025=hummock
+G00046,Site,morris_2022=Ryggmossen,new_2026=Luther Marsh Wildlife Management Area
+G00046,Lat,morris_2022=60.044,new_2026=43.912776
+G00046,Lon,morris_2022=17.327,new_2026=-80.393234
+G00046,Source,morris_2022=Morris et al. 2015,new_2026=Price et al. 2008
+G00046,Ks (m/s),morris_2022=0.000238771,liu_lennartz_2019=0.000235 | new_2026=0.000235
+G00046,Macroporosity (%),liu_lennartz_2019=53.0,new_2026=88.48628332785492
+G00046,Ks method,morris_2022=3_mod_cube,new_2026=5_permeameter
+G00047,Depth (m),morris_2022=0.12,liu_lennartz_2019=0.1
+G00047,Ks (m/s),morris_2022=0.000647585,liu_lennartz_2019=0.0006552638888888
+G00047,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00048,Depth (m),morris_2022=0.12,liu_lennartz_2019=0.1
+G00048,Ks (m/s),morris_2022=0.000327583,liu_lennartz_2019=0.0003184333333333
+G00048,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00049,Depth (m),morris_2022=0.28,liu_lennartz_2019=0.3
+G00049,Ks (m/s),morris_2022=5.5e-05,liu_lennartz_2019=5.323638888888889e-05
+G00049,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00050,Ks (m/s),morris_2022=0.044719982,qi_2025=0.047
+G00050,Bulk density (g/cm3),morris_2022=0.027830594,qi_2025=0.032
+G00051,Ks (m/s),morris_2022=0.000667612,qi_2025=0.0006790434448545
+G00051,Bulk density (g/cm3),morris_2022=0.089231928,qi_2025=0.081
+G00052,Site,morris_2022=Saint-Charles-de-Bellechasse,qi_2025=Wandering_River_Fen
+G00052,Lat,morris_2022=46.763,qi_2025=55.355
+G00052,Lon,morris_2022=-70.992,qi_2025=-112.517
+G00052,Ks (m/s),morris_2022=0.000801085,qi_2025=0.0008185352771872
+G00052,Bulk density (g/cm3),morris_2022=0.084454545,qi_2025=0.059
+G00053,Site,morris_2022=Saint-Charles-de-Bellechasse,qi_2025=Wandering_River_Fen
+G00053,Lat,morris_2022=46.763,qi_2025=55.355
+G00053,Lon,morris_2022=-70.992,qi_2025=-112.517
+G00053,Ks (m/s),morris_2022=0.002204192,qi_2025=0.0022226110770892
+G00053,Bulk density (g/cm3),morris_2022=0.038668099,qi_2025=0.11
+G00053,Microform,morris_2022=1_hollow,qi_2025=5_hummock
+G00054,Site,morris_2022=Saint-Charles-de-Bellechasse,qi_2025=Wandering_River_Fen
+G00054,Lat,morris_2022=46.763,qi_2025=55.355
+G00054,Lon,morris_2022=-70.992,qi_2025=-112.517
+G00054,Ks (m/s),morris_2022=0.000111108,qi_2025=0.0001087658034494
+G00054,Bulk density (g/cm3),morris_2022=0.053223321,qi_2025=0.12
+G00055,Ks (m/s),morris_2022=0.000395874,qi_2025=0.0003976179070414
+G00055,Bulk density (g/cm3),morris_2022=0.122230478,qi_2025=0.085
+G00056,Ks (m/s),morris_2022=0.031486728,qi_2025=0.0327566787083184
+G00056,Bulk density (g/cm3),morris_2022=0.014705882,qi_2025=0.02
+G00057,Site,morris_2022=Saint-Charles-de-Bellechasse,qi_2025=Wandering_River_Fen
+G00057,Lat,morris_2022=46.763,qi_2025=55.355
+G00057,Lon,morris_2022=-70.992,qi_2025=-112.517
+G00057,Ks (m/s),morris_2022=0.002468136,qi_2025=0.0025455844122715
+G00057,Bulk density (g/cm3),morris_2022=0.038498896,qi_2025=0.049
+G00058,Site,morris_2022=Wandering_River_Bog,qi_2025=Wandering_River_Fen
+G00058,Ks (m/s),morris_2022=0.046108036,qi_2025=0.047486840282335
+G00058,Bulk density (g/cm3),morris_2022=0.028435202,qi_2025=0.028
+G00059,Site,morris_2022=Wandering_River_Bog,qi_2025=Saint-Charles-de-Bellechasse
+G00059,Lat,morris_2022=55.355,qi_2025=46.763
+G00059,Lon,morris_2022=-112.517,qi_2025=-70.992
+G00059,Ks (m/s),morris_2022=0.004709989,qi_2025=0.0047434164902525
+G00059,Bulk density (g/cm3),morris_2022=0.058664145,qi_2025=0.033
+G00059,Microform,morris_2022=5_hummock,qi_2025=1_hollow
+G00060,Site,morris_2022=Wandering_River_Bog,qi_2025=Wandering_River_Fen
+G00060,Ks (m/s),morris_2022=0.000618129,qi_2025=0.0006505382386916
+G00060,Bulk density (g/cm3),morris_2022=0.16766668,qi_2025=0.053
+G00060,Microform,morris_2022=5_hummock,qi_2025=1_hollow
+G00061,Lat,morris_2022=55.9,qi_2025=55.355
+G00061,Lon,morris_2022=-112.55,qi_2025=-112.517
+G00061,Ks (m/s),morris_2022=0.020687638,qi_2025=0.0197989898732233
+G00061,Bulk density (g/cm3),morris_2022=0.034225352,qi_2025=0.037
+G00062,Lat,morris_2022=55.9,qi_2025=55.355
+G00062,Lon,morris_2022=-112.55,qi_2025=-112.517
+G00062,Ks (m/s),morris_2022=0.000583073,qi_2025=0.0005848076606885
+G00062,Bulk density (g/cm3),morris_2022=0.064446831,qi_2025=0.064
+G00062,Microform,morris_2022=5_hummock,qi_2025=1_hollow
+G00063,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00063,Ks (m/s),morris_2022=8.89e-06,qi_2025=8.933333e-06
+G00063,Bulk density (g/cm3),morris_2022=0.087049587,qi_2025=0.114927
+G00063,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00064,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00064,Depth (m),morris_2022=0.1125,liu_lennartz_2019=0.11
+G00064,Ks (m/s),morris_2022=5.21e-06,liu_lennartz_2019=5.4e-06 | qi_2025=5.4e-06
+G00064,Bulk density (g/cm3),morris_2022=0.109231405,liu_lennartz_2019=0.11 | qi_2025=0.110029
+G00064,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=fen
+G00064,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00065,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00065,Ks (m/s),morris_2022=4.11e-06,qi_2025=4.277850102563202e-06
+G00065,Bulk density (g/cm3),morris_2022=0.152808,qi_2025=0.114577
+G00065,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00066,Depth (m),morris_2022=0.0375,liu_lennartz_2019=0.04
+G00066,Ks (m/s),morris_2022=4.25e-06,liu_lennartz_2019=4.066667e-06
+G00066,Bulk density (g/cm3),morris_2022=0.114664,liu_lennartz_2019=0.115
+G00066,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=fen
+G00067,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00067,Ks (m/s),morris_2022=6.91e-06,qi_2025=6.689544266988597e-06
+G00067,Bulk density (g/cm3),morris_2022=0.110168,qi_2025=0.112245
+G00067,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00068,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00068,Depth (m),morris_2022=0.2625,liu_lennartz_2019=0.26
+G00068,Ks (m/s),morris_2022=7.86e-06,liu_lennartz_2019=7.933333e-06 | qi_2025=7.933333e-06
+G00068,Bulk density (g/cm3),morris_2022=0.136816,liu_lennartz_2019=0.137 | qi_2025=0.136735
+G00068,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=fen
+G00068,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00069,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00069,Ks (m/s),morris_2022=1.43e-06,qi_2025=1.4110677123685454e-06
+G00069,Bulk density (g/cm3),morris_2022=0.160424,qi_2025=0.160292
+G00069,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00070,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00070,Ks (m/s),morris_2022=4.93e-07,qi_2025=4.999999899999999e-07
+G00070,Bulk density (g/cm3),morris_2022=0.156976,qi_2025=0.15691
+G00070,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00071,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00071,Ks (m/s),morris_2022=9.61e-07,qi_2025=9.723966994550627e-07
+G00071,Bulk density (g/cm3),morris_2022=0.146056,qi_2025=0.145948
+G00071,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00072,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00072,Ks (m/s),morris_2022=1.21e-05,qi_2025=1.2199999999999998e-05
+G00072,Bulk density (g/cm3),morris_2022=0.104128,qi_2025=0.115044
+G00072,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00073,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00073,Ks (m/s),morris_2022=1.6e-05,qi_2025=1.6017990822821694e-05
+G00073,Bulk density (g/cm3),morris_2022=0.091512,qi_2025=0.0914869
+G00073,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00074,Lon,morris_2022=1.433,qi_2025=1.4333333333333331
+G00074,Ks (m/s),morris_2022=1.41e-05,qi_2025=1.4075496794074443e-05
+G00074,Bulk density (g/cm3),morris_2022=0.0774,qi_2025=0.0772595
+G00074,Disturbance,morris_2022=marginal drainage,qi_2025=drained
+G00075,Ks (m/s),morris_2022=4.93e-06,liu_lennartz_2019=4.716666666666667e-06
+G00075,Peatland type,morris_2022=rich fen,liu_lennartz_2019=fen
+G00076,Depth (m),morris_2022=0.7,liu_lennartz_2019=0.71
+G00076,Ks (m/s),morris_2022=1.8e-05,liu_lennartz_2019=1.86e-05
+G00076,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00078,Source,morris_2022=Unpublished,qi_2025=Morris et al. 2022
+G00078,Depth (m),morris_2022=0.025,qi_2025=0.01
+G00078,Ks method,morris_2022=6_Ksat_instrument,qi_2025=5_permeameter
+G00079,Source,morris_2022=Unpublished,qi_2025=Morris et al. 2022
+G00079,Depth (m),morris_2022=0.025,qi_2025=0.01
+G00079,Ks method,morris_2022=6_Ksat_instrument,qi_2025=5_permeameter
+G00080,Source,morris_2022=Unpublished,qi_2025=Morris et al. 2022
+G00080,Depth (m),morris_2022=0.025,qi_2025=0.01511972
+G00080,Ks method,morris_2022=6_Ksat_instrument,qi_2025=5_permeameter
+G00081,Source,morris_2022=Unpublished,qi_2025=Morris et al. 2022
+G00081,Depth (m),morris_2022=0.025,qi_2025=0.028862295
+G00081,Ks method,morris_2022=6_Ksat_instrument,qi_2025=5_permeameter
+G00082,Ks (m/s),morris_2022=5.99e-06,liu_lennartz_2019=5.95e-06
+G00086,Depth (m),morris_2022=0.175,liu_lennartz_2019=0.18
+G00086,Ks (m/s),morris_2022=0.000640331,liu_lennartz_2019=0.00067
+G00088,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00088,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00089,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00089,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00090,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00090,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00091,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00091,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00092,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00092,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00093,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00093,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00094,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00094,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00095,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00095,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00096,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00096,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00097,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00097,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00098,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00098,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00099,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00099,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00100,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00100,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00101,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00101,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00102,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00102,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00103,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00103,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00104,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00104,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00105,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00105,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00106,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00106,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00107,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00107,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00108,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00108,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00109,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00109,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00110,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00110,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00111,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00111,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00112,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00112,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00113,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00113,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00114,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00114,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00115,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00115,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00116,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00116,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00117,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00117,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00118,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00118,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00119,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00119,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00120,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00120,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00121,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00121,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00122,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00122,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00123,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00123,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00124,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00124,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00125,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00125,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00126,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00126,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00127,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00127,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00128,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00128,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00129,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00129,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00130,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00130,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00131,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00131,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00132,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00132,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00133,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00133,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00134,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00134,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00135,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00135,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00136,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00136,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00137,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00137,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00138,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00138,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00139,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00139,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00140,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00140,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00141,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00141,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00142,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00142,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00143,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00143,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00144,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00144,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00145,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00145,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00146,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00146,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00147,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00147,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00148,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00148,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00149,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00149,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00150,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00150,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00151,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00151,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00152,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00152,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00153,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00153,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00154,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00154,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00155,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00155,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00156,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00156,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00157,Source,morris_2022=Sherwood et al. 2013,qi_2025=Silins & Rothwell 1998
+G00157,Ks method,morris_2022=3_mod_cube,qi_2025=4_multi-step_outflow
+G00276,Depth (m),morris_2022=0.12,liu_lennartz_2019=0.1
+G00276,Ks (m/s),morris_2022=0.002024201,liu_lennartz_2019=0.0020878555555555
+G00276,Bulk density (g/cm3),morris_2022=0.055671342,liu_lennartz_2019=0.054
+G00276,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00309,Ks (m/s),morris_2022=1.56e-06,new_2026=1.58353e-06
+G00309,Bulk density (g/cm3),morris_2022=0.093705065,new_2026=0.093
+G00310,Ks (m/s),morris_2022=1.88e-06,new_2026=1.96068e-06
+G00310,Bulk density (g/cm3),morris_2022=0.089502979,new_2026=0.087
+G00311,Ks (m/s),morris_2022=1.96e-06,new_2026=2.008360000000001e-06
+G00311,Bulk density (g/cm3),morris_2022=0.07266286,new_2026=0.073
+G00312,Ks (m/s),morris_2022=3.53e-06,new_2026=3.69786e-06
+G00312,Bulk density (g/cm3),morris_2022=0.11395283,new_2026=0.113
+G00313,Ks (m/s),morris_2022=5.56e-06,new_2026=5.692800000000001e-06
+G00313,Bulk density (g/cm3),morris_2022=0.049973684,new_2026=0.047
+G00314,Ks (m/s),morris_2022=6.34e-06,new_2026=6.511810000000001e-06
+G00314,Bulk density (g/cm3),morris_2022=0.050821748,new_2026=0.049
+G00315,Ks (m/s),morris_2022=6.55e-06,new_2026=6.657399999999999e-06
+G00315,Bulk density (g/cm3),morris_2022=0.103033764,new_2026=0.104
+G00316,Ks (m/s),morris_2022=2.96e-05,new_2026=3.04178e-05
+G00316,Bulk density (g/cm3),morris_2022=0.049629096,new_2026=0.047
+G00317,Ks (m/s),morris_2022=3.38e-05,new_2026=3.39147e-05
+G00317,Bulk density (g/cm3),morris_2022=0.05847716,new_2026=0.058
+G00318,Ks (m/s),morris_2022=4.33e-05,new_2026=4.44253e-05
+G00318,Bulk density (g/cm3),morris_2022=0.069857001,new_2026=0.068
+G00319,Ks (m/s),morris_2022=4.53e-05,new_2026=4.618810000000001e-05
+G00319,Bulk density (g/cm3),morris_2022=0.061437934,new_2026=0.061
+G00329,Ks (m/s),morris_2022=3.46e-07,qi_2025=3.4641016151377545e-07
+G00330,Ks (m/s),morris_2022=1e-06,qi_2025=9.99499874937461e-07
+G00331,Ks (m/s),morris_2022=3.99e-06,qi_2025=3.988746670321393e-06
+G00332,Ks (m/s),morris_2022=6.59e-06,qi_2025=6.594929870741613e-06
+G00333,Ks (m/s),morris_2022=1.26e-05,qi_2025=1.2591032523188876e-05
+G00334,Ks (m/s),morris_2022=6.08e-06,qi_2025=6.0822364307876095e-06
+G00335,Ks (m/s),morris_2022=1e-05,qi_2025=1.002971584841764e-05
+G00336,Ks (m/s),morris_2022=1.17e-05,qi_2025=1.1719249122704066e-05
+G00337,Ks (m/s),morris_2022=6.46e-07,qi_2025=6.462197768561405e-07
+G00339,Ks (m/s),morris_2022=7.26e-07,qi_2025=7.256031973468695e-07
+G00340,Ks (m/s),morris_2022=2.86e-07,qi_2025=2.85657137141714e-07
+G00341,Ks (m/s),morris_2022=2.18e-07,qi_2025=2.179449471770337e-07
+G00342,Ks (m/s),morris_2022=6.79e-06,qi_2025=6.788556547602737e-06
+G00343,Ks (m/s),morris_2022=7.53e-06,qi_2025=7.533445426894656e-06
+G00344,Ks (m/s),morris_2022=4.24e-06,qi_2025=4.241049398439024e-06
+G00345,Ks (m/s),morris_2022=7.34e-06,qi_2025=7.3421386530084e-06
+G00346,Ks (m/s),morris_2022=5.35e-05,qi_2025=5.347945867340095e-05
+G00347,Ks (m/s),morris_2022=4.82e-06,qi_2025=4.820435664958095e-06
+G00348,Source,morris_2022=Boelter 1965,qi_2025=Boelter 1968
+G00349,Source,morris_2022=Boelter 1965,qi_2025=Boelter 1968
+G00350,Source,morris_2022=Boelter 1965,qi_2025=Boelter 1968
+G00351,Depth (m),morris_2022=0.8,liu_lennartz_2019=0.79
+G00351,Ks (m/s),morris_2022=1.36e-05,liu_lennartz_2019=1.34333e-05
+G00351,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00352,Depth (m),morris_2022=0.72,liu_lennartz_2019=0.71
+G00352,Ks (m/s),morris_2022=7.64e-06,liu_lennartz_2019=7.9e-06
+G00352,Peatland type,morris_2022=rich fen,liu_lennartz_2019=fen
+G00353,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00354,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00355,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00356,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00357,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00358,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00359,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00360,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00361,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00362,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00363,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00364,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00365,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00366,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00367,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00368,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00369,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00370,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00371,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00372,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00373,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00374,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00375,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00376,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00377,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00377,Ks (m/s),morris_2022=0.000432682,liu_lennartz_2019=0.00045
+G00377,Bulk density (g/cm3),morris_2022=0.011,liu_lennartz_2019=0.014
+G00377,Peatland type,morris_2022=poor fen,liu_lennartz_2019=raised bog
+G00378,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00379,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00380,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00381,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00382,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00383,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00384,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00385,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00386,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00387,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00388,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00389,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00390,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00391,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00392,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00393,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00394,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00395,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00396,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00397,Source,morris_2022=Goetz & Price 2013,qi_2025=Morries et al. 2022
+G00398,Ks (m/s),morris_2022=1.2e-05,liu_lennartz_2019=1.2082022662064197e-05
+G00398,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00398,Disturbance,morris_2022=natural,liu_lennartz_2019=drained
+G00399,Ks (m/s),morris_2022=4.62e-07,liu_lennartz_2019=4.400340235191667e-07
+G00399,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00400,Ks (m/s),morris_2022=6.99e-06,liu_lennartz_2019=6.666666666666667e-06
+G00400,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00400,Disturbance,morris_2022=natural,liu_lennartz_2019=drained
+G00401,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00402,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00403,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00404,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00405,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00406,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00407,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00408,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00409,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00410,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00411,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00412,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00413,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00414,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00415,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00416,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00417,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00418,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00419,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00420,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00421,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00422,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00423,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00424,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00425,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00426,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00427,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00428,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00429,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00430,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00431,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00432,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00433,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00434,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00435,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00436,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00437,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00438,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00439,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00440,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00441,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00442,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00443,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00444,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00445,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00446,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00447,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00448,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00449,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00450,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00451,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00452,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00453,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00454,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00455,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00456,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00457,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00458,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00459,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00460,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00461,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00462,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00463,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00464,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00465,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00467,Depth (m),morris_2022=0.09,qi_2025=0.1
+G00467,Ks (m/s),morris_2022=1.45e-07,qi_2025=1.49e-07
+G00467,Ks method,morris_2022=3_mod_cube,qi_2025=2_piezo
+G00467,Disturbance,morris_2022=drained,qi_2025=natural
+G00468,Depth (m),morris_2022=0.22,liu_lennartz_2019=0.2
+G00468,Ks (m/s),morris_2022=3.43e-06,liu_lennartz_2019=3.3600000000000004e-06
+G00468,Peatland type,morris_2022=blanket,liu_lennartz_2019=raised bog
+G00469,Depth (m),morris_2022=0.22,liu_lennartz_2019=0.2
+G00469,Ks (m/s),morris_2022=6.82e-07,liu_lennartz_2019=6.5245e-07
+G00469,Peatland type,morris_2022=blanket,liu_lennartz_2019=fen
+G00470,Depth (m),morris_2022=0.22,liu_lennartz_2019=0.2
+G00470,Ks (m/s),morris_2022=3.73e-07,liu_lennartz_2019=3.876388890454e-07
+G00470,Peatland type,morris_2022=blanket,liu_lennartz_2019=fen
+G00471,Depth (m),morris_2022=0.22,liu_lennartz_2019=0.2
+G00471,Ks (m/s),morris_2022=1.22e-07,liu_lennartz_2019=1.2000000000000004e-07
+G00471,Peatland type,morris_2022=blanket,liu_lennartz_2019=raised bog
+G00472,Depth (m),morris_2022=0.22,liu_lennartz_2019=0.2
+G00472,Ks (m/s),morris_2022=8.52e-07,liu_lennartz_2019=8.306722222222221e-07
+G00472,Peatland type,morris_2022=blanket,liu_lennartz_2019=fen
+G00473,Depth (m),morris_2022=0.48,liu_lennartz_2019=0.49
+G00473,Ks (m/s),morris_2022=7.81e-07,liu_lennartz_2019=7.666667000000001e-07
+G00473,Peatland type,morris_2022=blanket,liu_lennartz_2019=fen
+G00474,Ks (m/s),morris_2022=8.1e-06,liu_lennartz_2019=8.007302904154362e-06
+G00474,Peatland type,morris_2022=raised bog,liu_lennartz_2019=fen
+G00475,Ks (m/s),morris_2022=1.89e-06,liu_lennartz_2019=1.920818179904586e-06
+G00475,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00476,Ks (m/s),morris_2022=0.000138596,qi_2025=0.0001414213562373
+G00476,Ks method,morris_2022=2_piezo,qi_2025=3_mod_cube
+G00476,Disturbance,morris_2022=marginal drainage,qi_2025=natural
+G00476,Microform,morris_2022=5_hummock,qi_2025=1_hollow
+G00477,Depth (m),morris_2022=0.5,liu_lennartz_2019=0.49
+G00477,Ks (m/s),morris_2022=1.2e-06,liu_lennartz_2019=1.233333e-06
+G00477,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00478,Ks (m/s),morris_2022=6.32e-06,liu_lennartz_2019=6.63e-06
+G00478,Peatland type,morris_2022=poor fen,liu_lennartz_2019=raised bog
+G00479,Source,morris_2022=Evans et al. 2016,qi_2025=Morries et al. 2022
+G00479,Ks method,morris_2022=2_piezo,qi_2025=5_permeameter
+G00479,Disturbance,morris_2022=compound disturbance,qi_2025=drained
+G00480,Source,morris_2022=Evans et al. 2016,qi_2025=Morries et al. 2022
+G00480,Ks method,morris_2022=2_piezo,qi_2025=5_permeameter
+G00480,Disturbance,morris_2022=compound disturbance,qi_2025=drained
+G00481,Source,morris_2022=Evans et al. 2016,qi_2025=Morries et al. 2022
+G00481,Ks method,morris_2022=2_piezo,qi_2025=5_permeameter
+G00481,Disturbance,morris_2022=compound disturbance,qi_2025=drained
+G00482,Source,morris_2022=Evans et al. 2016,qi_2025=Morries et al. 2022
+G00482,Ks method,morris_2022=2_piezo,qi_2025=5_permeameter
+G00482,Disturbance,morris_2022=compound disturbance,qi_2025=drained
+G00483,Source,morris_2022=Evans et al. 2016,qi_2025=Morries et al. 2022
+G00483,Ks method,morris_2022=2_piezo,qi_2025=5_permeameter
+G00483,Disturbance,morris_2022=compound disturbance,qi_2025=drained
+G00490,Ks (m/s),morris_2022=0.000839791,liu_lennartz_2019=0.0008057861111111
+G00490,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00491,Ks (m/s),morris_2022=1.93e-05,liu_lennartz_2019=1.913888888888889e-05
+G00491,Disturbance,morris_2022=water treatment,liu_lennartz_2019=drained
+G00492,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00492,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00493,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00493,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00494,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00494,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00495,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00495,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00496,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00496,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00497,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00497,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00498,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00498,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00499,Ks (m/s),morris_2022=0.002861025,liu_lennartz_2019=0.0029110277777777
+G00499,Peatland type,morris_2022=rich fen,liu_lennartz_2019=fen
+G00500,Ks (m/s),morris_2022=4.67e-05,liu_lennartz_2019=4.630555555555556e-05
+G00500,Peatland type,morris_2022=rich fen,liu_lennartz_2019=raised bog
+G00500,Disturbance,morris_2022=water treatment,liu_lennartz_2019=natural
+G00501,Ks (m/s),morris_2022=0.000997674,liu_lennartz_2019=0.0010212027777777
+G00501,Peatland type,morris_2022=rich fen,liu_lennartz_2019=fen
+G00502,Site,morris_2022=Kompsasuo,new_2026=Pelso
+G00502,Lat,morris_2022=65.721,new_2026=64.502
+G00502,Lon,morris_2022=26.021,new_2026=26.381
+G00502,Source,morris_2022=Unpublished,new_2026=Mustamo et al. 2016
+G00502,Ks (m/s),morris_2022=2.28e-06,liu_lennartz_2019=2.3888888888888887e-06 | new_2026=2.388888888888889e-06
+G00502,Peatland type,morris_2022=rich fen,liu_lennartz_2019=raised bog | new_2026=raised bog
+G00502,Disturbance,morris_2022=water treatment,liu_lennartz_2019=natural | new_2026=natural
+G00503,Ks (m/s),morris_2022=8.69e-06,liu_lennartz_2019=8.56e-06
+G00503,Peatland type,morris_2022=rich fen,liu_lennartz_2019=raised bog
+G00504,Source,morris_2022=Unpublished,qi_2025=Menberu et al. 2021
+G00504,Ks method,morris_2022=2_piezo,qi_2025=5_permeameter
+G00504,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00505,Ks (m/s),morris_2022=0.001187503,liu_lennartz_2019=0.001241125
+G00505,Peatland type,morris_2022=rich fen,liu_lennartz_2019=fen
+G00506,Source,morris_2022=Unpublished,qi_2025=Menberu et al. 2021
+G00506,Ks (m/s),morris_2022=3.06e-05,qi_2025=3.058940690946329e-05
+G00506,Ks method,morris_2022=2_piezo,qi_2025=5_permeameter
+G00506,Disturbance,morris_2022=water treatment,qi_2025=drained
+G00507,Ks (m/s),morris_2022=0.000914125,liu_lennartz_2019=0.0009479138888888
+G00507,Peatland type,morris_2022=rich fen,liu_lennartz_2019=fen
+G00508,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00509,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00509,Ks (m/s),morris_2022=0.000888,qi_2025=0.000925
+G00510,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00511,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00511,Ks (m/s),morris_2022=0.000821,qi_2025=0.000828
+G00512,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00513,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00514,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00514,Ks (m/s),morris_2022=0.000474,qi_2025=0.000465
+G00515,Ks (m/s),morris_2022=0.00084,liu_lennartz_2019=0.0008080555555555
+G00515,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=raised bog
+G00516,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00516,Ks (m/s),morris_2022=0.00042,qi_2025=0.000421
+G00517,Ks (m/s),morris_2022=0.000201,liu_lennartz_2019=0.0001995
+G00517,Disturbance,morris_2022=natural,liu_lennartz_2019=drained
+G00518,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00519,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00520,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00521,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00522,Source,morris_2022=Unpublished,qi_2025=Morries et al. 2022
+G00523,Ks (m/s),morris_2022=5.97e-05,liu_lennartz_2019=6.237916666666667e-05
+G00523,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=fen
+G00524,Depth (m),morris_2022=0.37,new_2026=0.375
+G00524,Ks (m/s),morris_2022=4.84e-05,new_2026=4.630555555555556e-05
+G00526,Ks (m/s),morris_2022=1.82e-05,qi_2025=1.77e-05
+G00541,Ks (m/s),morris_2022=0.002,liu_lennartz_2019=0.0019830722222222
+G00541,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00542,Ks (m/s),morris_2022=1.5795e-05,liu_lennartz_2019=1.5950388888888887e-05
+G00542,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00543,Ks (m/s),morris_2022=0.00012604,liu_lennartz_2019=0.00012543
+G00543,Peatland type,morris_2022=poor fen,liu_lennartz_2019=raised bog
+G00544,Ks (m/s),morris_2022=1.2426e-05,liu_lennartz_2019=1.2416166666666666e-05
+G00544,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00545,Ks (m/s),morris_2022=2.17e-05,liu_lennartz_2019=2.211111111111111e-05
+G00545,Disturbance,morris_2022=natural,liu_lennartz_2019=drained
+G00546,Ks (m/s),morris_2022=4.79e-08,liu_lennartz_2019=4.6023333333333344e-08
+G00546,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00547,Ks (m/s),morris_2022=6.87e-07,liu_lennartz_2019=7.151805555555555e-07
+G00547,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00548,Ks (m/s),morris_2022=8.65e-06,liu_lennartz_2019=8.217592592592584e-06
+G00548,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00548,Disturbance,morris_2022=natural,liu_lennartz_2019=drained
+G00549,Ks (m/s),morris_2022=9.6e-07,liu_lennartz_2019=1.0004138888888888e-06
+G00549,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00550,Ks (m/s),morris_2022=4.18e-06,liu_lennartz_2019=4.09e-06
+G00550,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=raised bog
+G00551,Ks (m/s),morris_2022=3.12e-05,liu_lennartz_2019=3.212888888888889e-05
+G00551,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=fen
+G00552,Ks (m/s),morris_2022=1.74e-05,liu_lennartz_2019=1.713e-05
+G00552,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=raised bog
+G00553,Ks (m/s),morris_2022=0.002390978,liu_lennartz_2019=0.0023675388888888
+G00553,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=fen
+G00554,Ks (m/s),morris_2022=0.001158629,liu_lennartz_2019=0.0011591638888888
+G00554,Peatland type,morris_2022=moderate fen,liu_lennartz_2019=fen
+G00555,Ks (m/s),morris_2022=1.97e-07,liu_lennartz_2019=1.9e-07
+G00556,Ks (m/s),morris_2022=7.2208e-05,liu_lennartz_2019=7.330361111111111e-05
+G00556,Peatland type,morris_2022=rich fen,liu_lennartz_2019=fen
+G00557,Ks (m/s),morris_2022=5.58e-06,liu_lennartz_2019=5.36e-06
+G00557,Peatland type,morris_2022=rich fen,liu_lennartz_2019=raised bog
+G00558,Ks (m/s),morris_2022=0.00015334,liu_lennartz_2019=0.0001533061111111
+G00558,Peatland type,morris_2022=rich fen,liu_lennartz_2019=fen
+G00559,Ks (m/s),morris_2022=3.88e-05,liu_lennartz_2019=3.841805555555556e-05
+G00559,Peatland type,morris_2022=poor fen,liu_lennartz_2019=fen
+G00560,Depth (m),morris_2022=0.025,liu_lennartz_2019=0.04
+G00560,Ks (m/s),morris_2022=4.64e-06,liu_lennartz_2019=4.500000000000001e-06
+G00560,Peatland type,morris_2022=blanket,liu_lennartz_2019=fen
+G00561,Source,qi_2025=Berglund & Berglund 2011,new_2026=Berglund & Berglund 2010
+G00561,Porosity (%),qi_2025=88.0,new_2026=88.5654106484443
+G00561,von Post,qi_2025=1.0,new_2026=1.5
+G00562,Source,qi_2025=Berglund & Berglund 2011,new_2026=Berglund & Berglund 2010
+G00562,Porosity (%),qi_2025=81.0,new_2026=81.2975367287896
+G00562,von Post,qi_2025=9.0,new_2026=9.5
+G00563,Source,qi_2025=Berglund & Berglund 2011,new_2026=Berglund & Berglund 2010
+G00563,Porosity (%),qi_2025=86.0,new_2026=85.803195134123
+G00563,von Post,qi_2025=8.0,new_2026=8.5
+G00569,Bulk density (g/cm3),liu_lennartz_2019=0.032,qi_2025=0.0316085666666666
+G00570,Bulk density (g/cm3),liu_lennartz_2019=0.026,qi_2025=0.025737
+G00571,Bulk density (g/cm3),liu_lennartz_2019=0.031,qi_2025=0.0311681999999999
+G00572,Bulk density (g/cm3),liu_lennartz_2019=0.032,qi_2025=0.0316575
+G00573,Bulk density (g/cm3),liu_lennartz_2019=0.047,qi_2025=0.0472661
+G00574,Bulk density (g/cm3),liu_lennartz_2019=0.041,qi_2025=0.0407094666666666
+G00084,Site,morris_2022=Victor_Mine,qi_2025=St. Arséne peatland
+G00084,Lat,morris_2022=52.839,qi_2025=47.93028
+G00084,Lon,morris_2022=-83.93,qi_2025=-69.44833
+G00084,Source,morris_2022=Unpublished,qi_2025=McCarter & Price 2014
+G00084,Ks (m/s),morris_2022=0.000606288,liu_lennartz_2019=0.0006222222222222 | qi_2025=0.0006222222222222
+G00084,Bulk density (g/cm3),liu_lennartz_2019=0.028,qi_2025=0.02825685
+G00084,Ks method,morris_2022=5_permeameter,qi_2025=7_model_fit
+G00085,Site,morris_2022=Victor_Mine,qi_2025=St. Arséne peatland
+G00085,Lat,morris_2022=52.839,qi_2025=47.93028
+G00085,Lon,morris_2022=-83.93,qi_2025=-69.44833
+G00085,Source,morris_2022=Unpublished,qi_2025=McCarter & Price 2014
+G00085,Ks (m/s),morris_2022=0.000690613,liu_lennartz_2019=0.0006611111111111 | qi_2025=0.0006611111111111
+G00085,Bulk density (g/cm3),liu_lennartz_2019=0.037,qi_2025=0.0369908
+G00085,Ks method,morris_2022=5_permeameter,qi_2025=7_model_fit
+G00575,Bulk density (g/cm3),liu_lennartz_2019=0.033,qi_2025=0.0330275
+G00576,Bulk density (g/cm3),liu_lennartz_2019=0.033,qi_2025=0.0331743
+G00577,Bulk density (g/cm3),liu_lennartz_2019=0.037,qi_2025=0.0372844
+G00578,Bulk density (g/cm3),liu_lennartz_2019=0.038,qi_2025=0.03750455
+G00466,Site,morris_2022=Moor_House,qi_2025=Saint-Charles-de-Bellechasse
+G00466,Lat,morris_2022=54.696,qi_2025=47.25
+G00466,Lon,morris_2022=-2.383,qi_2025=-71.633
+G00466,Source,morris_2022=Holden et al. 2001,qi_2025=McCarter & Price 2014
+G00466,Depth (m),morris_2022=0.09,liu_lennartz_2019=0.075 | qi_2025=0.075
+G00466,Ks (m/s),morris_2022=0.000376737,liu_lennartz_2019=0.0003638888888888 | qi_2025=0.0003638888888888
+G00466,Bulk density (g/cm3),liu_lennartz_2019=0.022,qi_2025=0.0222140666666666
+G00466,Ks method,morris_2022=3_mod_cube,qi_2025=5_permeameter
+G00466,Peatland type,morris_2022=blanket,liu_lennartz_2019=raised bog
+G00466,Disturbance,morris_2022=drained,liu_lennartz_2019=natural | qi_2025=natural
+G00579,Bulk density (g/cm3),liu_lennartz_2019=0.038,qi_2025=0.0380183333333333
+G00083,Site,morris_2022=Victor_Mine,qi_2025=Saint-Charles-de-Bellechasse
+G00083,Lat,morris_2022=52.839,qi_2025=47.25
+G00083,Lon,morris_2022=-83.93,qi_2025=-71.633
+G00083,Source,morris_2022=Unpublished,qi_2025=McCarter & Price 2014
+G00083,Ks (m/s),morris_2022=0.000560948,liu_lennartz_2019=0.0005611111111111 | qi_2025=0.0005611111111111
+G00083,Bulk density (g/cm3),morris_2022=0.047054505,liu_lennartz_2019=0.051 | qi_2025=0.0510335999999999
+G00087,Site,morris_2022=Victor_Mine,qi_2025=Saint-Charles-de-Bellechasse
+G00087,Lat,morris_2022=52.839,qi_2025=47.25
+G00087,Lon,morris_2022=-83.93,qi_2025=-71.633
+G00087,Source,morris_2022=Unpublished,qi_2025=McCarter & Price 2014
+G00087,Ks (m/s),morris_2022=0.000561041,liu_lennartz_2019=0.0005805555555555 | qi_2025=0.0005805555555555
+G00087,Bulk density (g/cm3),liu_lennartz_2019=0.065,qi_2025=0.0649786
+G00580,Bulk density (g/cm3),liu_lennartz_2019=0.069,qi_2025=0.0692844
+G00581,Bulk density (g/cm3),liu_lennartz_2019=0.031,qi_2025=0.0311193
+G00582,Bulk density (g/cm3),liu_lennartz_2019=0.029,qi_2025=0.0287706
+G00583,Bulk density (g/cm3),liu_lennartz_2019=0.029,qi_2025=0.0293578
+G00077,Site,morris_2022=NOBEL,qi_2025=St. Arséne peatland
+G00077,Lat,morris_2022=45.788,qi_2025=47.93028
+G00077,Lon,morris_2022=-80.16,qi_2025=-69.44833
+G00077,Source,morris_2022=Unpublished,qi_2025=McCarter & Price 2014
+G00077,Ks (m/s),morris_2022=0.002373333,liu_lennartz_2019=0.002425 | qi_2025=0.002425
+G00077,Bulk density (g/cm3),liu_lennartz_2019=0.03,qi_2025=0.0302385
+G00077,Ks method,morris_2022=6_Ksat_instrument,qi_2025=7_model_fit
+G00077,Peatland type,morris_2022=poor fen,liu_lennartz_2019=raised bog
+G00584,Bulk density (g/cm3),liu_lennartz_2019=0.038,qi_2025=0.0384587
+G00585,Bulk density (g/cm3),liu_lennartz_2019=0.029,qi_2025=0.0293578
+G00565,Macroporosity (%),liu_lennartz_2019=86.995445618626,qi_2025=87.0 | new_2026=88.99534092020363
+G00566,Macroporosity (%),liu_lennartz_2019=84.488010478924,qi_2025=84.0 | new_2026=86.45284793192222
+G00568,Macroporosity (%),liu_lennartz_2019=66.0,new_2026=87.96318106117099
+G00564,Porosity (%),qi_2025=93.3,new_2026=86.0
+G00567,Macroporosity (%),liu_lennartz_2019=72.0,new_2026=86.81051536805367

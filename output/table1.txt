@@ -1,0 +1,30 @@
+Shortname	Source	Range of BD	Context	PTF in standard units	Reported statistic
+B18	Bourgalt et al. 2018	0.03-0.18	generic	log₁₀(Ks) = -29.45*BD - 2.14	R2 = 0.53
+B69	Boelter et al. 1969	0.05-0.2	pristine	log₁₀(Ks) = -16.07*BD - 3.59	r2 = 0.54
+B83B	Bloemen et al. 1983	0.03-0.6	bog	log₁₀(Ks) = -2.83*log₁₀(BD) - 7.38	r = -0.64
+B83F	Bloemen et al. 1983	0.03-0.6	fen	log₁₀(Ks) = -3.62*log₁₀(BD) - 7.51	r = -0.523
+BS14	Branham and Strack 2014	0.02-0.2	generic	log₁₀(Ks) = -5.10*log₁₀(BD) - 9.32	p<0.001
+GB13B	Grover & Baldock 2013	0-0.3	bog	log₁₀(Ks) = -9.16*BD - 3.34	r2 = 0.52, p = 0.0079
+GB13D	Grover & Baldock 2013	0.25-0.9	disturbed	log₁₀(Ks) = -2.01*BD - 3.60	r2 = 0.72, p=0.0009
+L20A	Liu et al. 2020	0.02-0.6	disturbed	log₁₀(Ks) = -2.42*log₁₀(BD) - 7.68	R2 = 0.51, p<0.001
+L20F	Liu et al. 2020	0.02-0.25	forest	log₁₀(Ks) = -26.45*BD - 2.03	R2 = 0.73, p<0.001
+LL19A	Liu & Lennartz 2019	0.0-0.76	generic	log₁₀(Ks) = 19.55*BD^(2) - 15.80*BD - 3.62	R2 = 0.4, p<0.001
+LL19Se	Liu & Lennartz 2019	0-0.2	sedge	log₁₀(Ks) = -9.43*BD - 4.00	R2 = 0.21, p=0.008
+LL19Sp	Liu & Lennartz 2019	0-0.2	sphagnum	log₁₀(Ks) = 172.73*BD^(2) - 55.11*BD - 2.19	R2 = 0.53, p<0.001
+LL19W	Liu & Lennartz 2019	0-0.2	woody	log₁₀(Ks) = -26.54*BD - 2.02	R2 = 0.73, p<0.001
+LL20	Lennartz and Liu 2020	0-1	generic	log₁₀(Ks) = -17.01*BD - 3.37 (BD < 0.20), log₁₀(Ks) = -6.77 (BD > 0.20)	R2 = 0.44, p<0.001
+M16C	Mustamo et al. 2016 	0.1-0.8	disturbed	log₁₀(Ks) = 0.49*BD - 7.43	p=0.036
+M16E	Mustamo et al. 2016 	0.1-0.25	disturbed	log₁₀(Ks) = -1.55*BD - 6.74	p=0.21
+M16F	Mustamo et al. 2016 	0.08-0.2	forest	log₁₀(Ks) = -10.32*BD - 3.61	p=0.043
+M16P	Mustamo et al. 2016 	0.02-0.25	pristine	log₁₀(Ks) = -21.00*BD - 2.82	p=0.085
+M22	Morris et al. 2022	0.01-0.3	generic	log₁₀(Ks) = -2.25*log₁₀(BD) - 1.09*log₁₀(depth) - 7.21	R2 = 0.482
+OC20	O'Connor et al. 2020	0-2	permafrost	log₁₀(Ks) = -2.85*log₁₀(BD) - 6.52	R2 = 0.75
+P73Sp	Päivänen 1973	0.04-0.2	sphagnum	log₁₀(Ks) = -15.22*BD - 4.03	R2 = 0.51
+P73WS	Päivänen 1973	0.04-0.2	woody	log₁₀(Ks) = -8.69*BD - 4.23	R2 = 0.17
+Q25B	Qi et al. 2025	0-0.4	bog	log₁₀(Ks) = -4.03*log₁₀(BD) - 9.41	R2 = 0.4, p<0.001
+Q25F	Qi et al. 2025	0-1	fen	log₁₀(Ks) = -2.22*log₁₀(BD) - 6.98	R2 = 0.41, p<0.001
+Q25P	Qi et al. 2025	0-1	permafrost	log₁₀(Ks) = -2.51*log₁₀(BD) - 6.43	R2 = 0.47, p<0.001
+Q25T	Qi et al. 2025	0-1	tropic	log₁₀(Ks) = -2.87*log₁₀(BD) - 6.50	R2 = 0.48, p<0.001
+S05	Surridge et al. 2005	0.07-0.17	fen	log₁₀(Ks) = log₁₀(3.30e-05 - 0.00*BD)	r2  = 0.6962
+SR98	Sillins and Rothwell, 1998	0.01-0.2	generic	log₁₀(Ks) = -27.18*BD - 1.99	r2 = 0.73
+W77	Walmsey 1977	0.03-0.14	sphagnum	log₁₀(Ks) = -43*BD - 1.64	
